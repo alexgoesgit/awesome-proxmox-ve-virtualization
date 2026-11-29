@@ -1683,6 +1683,13 @@
           "favicon": "https://icons.duckduckgo.com/ip3/www.cloudmox.eu.ico"
         },
         {
+          "name": "NodeRings",
+          "url": "https://noderings.com",
+          "description": "SaaS control plane and VPS marketplace for hosting providers who connect Proxmox VE (also VirtFusion and SolusVM 2).",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/noderings.com.ico"
+        },
+        {
           "name": "Proxmox VE VPS & Cloud For WHMCS",
           "url": "https://www.modulesgarden.com/products/whmcs/proxmox-ve-vps",
           "description": "High-powered module that automates every step of the virtual server provisioning process, from initial setup to ongoing management.",
@@ -1724,13 +1731,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 195,
+  "itemCount": 196,
   "lastCommit": {
-    "sha": "f58551090b4c505c957d3e82837d7e89427a9a98",
-    "short_sha": "f585510",
-    "message": "Add vGPU tutorials",
+    "sha": "f7b29f1d47d80df97eb71d01e1c3ac21386c3c47",
+    "short_sha": "f7b29f1",
+    "message": "Merge pull request #20 from shaygun/shaygun-patch-1",
     "author": "Alexander K.",
-    "date": "2026-11-29T10:42:05Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f58551090b4c505c957d3e82837d7e89427a9a98"
+    "date": "2026-11-29T10:49:37Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f7b29f1d47d80df97eb71d01e1c3ac21386c3c47"
   }
 }
