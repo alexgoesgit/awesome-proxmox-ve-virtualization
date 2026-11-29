@@ -1372,6 +1372,13 @@
       "name": "Security",
       "items": [
         {
+          "name": "hvpatch",
+          "url": "https://github.com/prepaid-host/hvpatch",
+          "description": "Kernel livepatching for Proxmox VE hosts: applies kernel security fixes without a reboot, with prebuilt signed patches.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "Proxmox Hardening Guide",
           "url": "https://github.com/HomeSecExplorer/Proxmox-Hardening-Guide",
           "description": "Security hardening guides for PVE and PBS, built on CIS Debian Benchmark with Proxmox specific best practices.",
@@ -1703,13 +1710,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 192,
+  "itemCount": 193,
   "lastCommit": {
-    "sha": "aea80abe240fdcc1022794f26fbe71ecff7a311c",
-    "short_sha": "aea80ab",
-    "message": "Add Salvanza, LibreNMS, Proxmox Pulse",
+    "sha": "8d5e8d7c5c2cd5139f13cf2123fca6d79b758d6e",
+    "short_sha": "8d5e8d7",
+    "message": "Merge pull request #21 from c-sakel/add-hvpatch",
     "author": "Alexander K.",
-    "date": "2026-11-22T13:59:59Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/aea80abe240fdcc1022794f26fbe71ecff7a311c"
+    "date": "2026-11-29T10:36:05Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/8d5e8d7c5c2cd5139f13cf2123fca6d79b758d6e"
   }
 }
