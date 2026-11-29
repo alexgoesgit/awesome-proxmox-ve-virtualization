@@ -1575,6 +1575,13 @@
           "favicon": "https://cdn.simpleicons.org/youtube/FF0000"
         },
         {
+          "name": "NVIDIA vGPU on Proxmox VE",
+          "url": "https://pve.proxmox.com/wiki/NVIDIA_vGPU_on_Proxmox_VE",
+          "description": "The article describes how to use NVIDIA vGPU software with the Proxmox Virtual Environment (Proxmox VE).",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/pve.proxmox.com.ico"
+        },
+        {
           "name": "Proxmox Pulse",
           "url": "https://proxmoxpulse.com/",
           "description": "Practical guides for Proxmox VE administrators.",
@@ -1625,6 +1632,13 @@
             }
           ],
           "favicon": "https://icons.duckduckgo.com/ip3/technotim.live.ico"
+        },
+        {
+          "name": "Tutorial for setting up vGPU Unlock on PVE 8.x",
+          "url": "https://gitlab.com/polloloco/vgpu-proxmox",
+          "description": "Guide to install NVIDIA vGPU host drivers on Proxmox VE.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/gitlab/FC6D26"
         },
         {
           "name": "VirtualizationHowTo",
@@ -1710,13 +1724,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 193,
+  "itemCount": 195,
   "lastCommit": {
-    "sha": "8d5e8d7c5c2cd5139f13cf2123fca6d79b758d6e",
-    "short_sha": "8d5e8d7",
-    "message": "Merge pull request #21 from c-sakel/add-hvpatch",
+    "sha": "f58551090b4c505c957d3e82837d7e89427a9a98",
+    "short_sha": "f585510",
+    "message": "Add vGPU tutorials",
     "author": "Alexander K.",
-    "date": "2026-11-29T10:36:05Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/8d5e8d7c5c2cd5139f13cf2123fca6d79b758d6e"
+    "date": "2026-11-29T10:42:05Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f58551090b4c505c957d3e82837d7e89427a9a98"
   }
 }
