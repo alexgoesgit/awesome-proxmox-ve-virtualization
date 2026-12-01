@@ -1020,6 +1020,13 @@
           "favicon": "https://icons.duckduckgo.com/ip3/multiportal.io.ico"
         },
         {
+          "name": "NetApp Shift Toolkit",
+          "url": "https://docs.netapp.com/us-en/netapp-solutions-virtualization/migration/shift-toolkit-overview.html",
+          "description": "Standalone product designed to simplify and accelerate VM migrations across hypervisors, such as VMware ESXi, Microsoft Hyper-V, Oracle Linux Virtualization Manager, Redhat OpenShift, Proxmox VE and others.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/netapp/0067C5"
+        },
+        {
           "name": "proxmove",
           "url": "https://github.com/ossobv/proxmove",
           "description": "Migrate virtual machines between different Proxmox VE clusters with minimal downtime.",
@@ -1738,13 +1745,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 197,
+  "itemCount": 198,
   "lastCommit": {
-    "sha": "de264bc1ca4a79cf4a4368e2a2e0fff2ff760a91",
-    "short_sha": "de264bc",
-    "message": "Merge pull request #22 from ammar-hassoun/add-envmap",
+    "sha": "0d84ab76253b7ce9564629ba4fa729813f2f307b",
+    "short_sha": "0d84ab7",
+    "message": "Add NetApp Shift Toolkit",
     "author": "Alexander K.",
-    "date": "2026-12-01T18:29:36Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/de264bc1ca4a79cf4a4368e2a2e0fff2ff760a91"
+    "date": "2026-12-01T18:43:04Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/0d84ab76253b7ce9564629ba4fa729813f2f307b"
   }
 }
