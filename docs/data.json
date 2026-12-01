@@ -999,6 +999,13 @@
       "name": "Migration",
       "items": [
         {
+          "name": "EnvMap",
+          "url": "https://github.com/ammar-hassoun/envmap",
+          "description": "Open-source self-hosted DevOps control plane with a preview feature for moving VMs from VMware ESXi to Proxmox VE.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "Migrate to Proxmox VE",
           "url": "https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE",
           "description": "Official guide for moving VMs to Proxmox VE, including the ESXi import wizard.",
@@ -1731,13 +1738,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 196,
+  "itemCount": 197,
   "lastCommit": {
-    "sha": "f7b29f1d47d80df97eb71d01e1c3ac21386c3c47",
-    "short_sha": "f7b29f1",
-    "message": "Merge pull request #20 from shaygun/shaygun-patch-1",
+    "sha": "de264bc1ca4a79cf4a4368e2a2e0fff2ff760a91",
+    "short_sha": "de264bc",
+    "message": "Merge pull request #22 from ammar-hassoun/add-envmap",
     "author": "Alexander K.",
-    "date": "2026-11-29T10:49:37Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f7b29f1d47d80df97eb71d01e1c3ac21386c3c47"
+    "date": "2026-12-01T18:29:36Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/de264bc1ca4a79cf4a4368e2a2e0fff2ff760a91"
   }
 }
