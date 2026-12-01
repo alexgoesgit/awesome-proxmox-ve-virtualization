@@ -207,6 +207,7 @@
 
 ## Migration
 
+* [EnvMap](https://github.com/ammar-hassoun/envmap) - Open-source self-hosted DevOps control plane with a preview feature for moving VMs from VMware ESXi to Proxmox VE.
 * [Migrate to Proxmox VE](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE) - Official guide for moving VMs to Proxmox VE, including the ESXi import wizard.
 * [MultiPortal Migrator](https://multiportal.io/vmware-to-proxmox-migration/) - Orchestrated VM Migration from VMware to Proxmox.
 * [proxmove](https://github.com/ossobv/proxmove) - Migrate virtual machines between different Proxmox VE clusters with minimal downtime.
