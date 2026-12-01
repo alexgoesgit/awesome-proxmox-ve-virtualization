@@ -213,6 +213,7 @@
 * [NetApp Shift Toolkit](https://docs.netapp.com/us-en/netapp-solutions-virtualization/migration/shift-toolkit-overview.html) - Standalone product designed to simplify and accelerate VM migrations across hypervisors, such as VMware ESXi, Microsoft Hyper-V, Oracle Linux Virtualization Manager, Redhat OpenShift, Proxmox VE and others.
 * [proxmove](https://github.com/ossobv/proxmove) - Migrate virtual machines between different Proxmox VE clusters with minimal downtime.
 * [ProxMigrate](https://github.com/AthenaNetworks/ProxMigrate) - Powerful, user-friendly command-line tool for migrating virtual machines between Proxmox VE servers.
+* [V2K Migrate](https://v2kmigrate.com/) - Enterprise tool designed to migrate virtual machines from VMware to Apache CloudStack and Proxmox VE.
 
 ## Mobile Apps
 
