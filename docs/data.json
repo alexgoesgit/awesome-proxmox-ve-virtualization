@@ -1039,6 +1039,13 @@
           "description": "Powerful, user-friendly command-line tool for migrating virtual machines between Proxmox VE servers.",
           "links": [],
           "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
+          "name": "V2K Migrate",
+          "url": "https://v2kmigrate.com/",
+          "description": "Enterprise tool designed to migrate virtual machines from VMware to Apache CloudStack and Proxmox VE.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/v2kmigrate.com.ico"
         }
       ],
       "subgroups": []
@@ -1745,13 +1752,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 198,
+  "itemCount": 199,
   "lastCommit": {
-    "sha": "0d84ab76253b7ce9564629ba4fa729813f2f307b",
-    "short_sha": "0d84ab7",
-    "message": "Add NetApp Shift Toolkit",
+    "sha": "2252b4f80bfc1923fbf2d86f07ea2711a020760a",
+    "short_sha": "2252b4f",
+    "message": "Add V2K Migrate",
     "author": "Alexander K.",
-    "date": "2026-12-01T18:43:04Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/0d84ab76253b7ce9564629ba4fa729813f2f307b"
+    "date": "2026-12-01T20:56:21Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/2252b4f80bfc1923fbf2d86f07ea2711a020760a"
   }
 }
