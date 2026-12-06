@@ -686,6 +686,13 @@
       "name": "Guest Automation",
       "items": [
         {
+          "name": "NoctHost cloud-init generator",
+          "url": "https://nocthost.com/tools/cloud-init-generator",
+          "description": "Browser tool that writes #cloud-config user-data for Ubuntu and Debian guests: sudo user with SSH key, root and password login off, updates, ufw, fail2ban and swap.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/nocthost.com.ico"
+        },
+        {
           "name": "Open Image Cloud",
           "url": "https://openimages.cloud",
           "description": "Signed, boot-tested qcow2 cloud images for Proxmox VE templates, kept up to date on the node by oic-sync.",
@@ -1718,6 +1725,13 @@
           "favicon": "https://icons.duckduckgo.com/ip3/www.modulesgarden.com.ico"
         },
         {
+          "name": "ProxCloud",
+          "url": "https://github.com/mutex-solutions/proxcloud",
+          "description": "Multi-tenant cloud billing & self-service private-cloud portal for Proxmox VE.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "Proxmox VPS WHMCS Module",
           "url": "https://whmcsglobalservices.com/proxmox-vps-whmcs-module/",
           "description": "Provisioning and management suite from WHMCS Global Services. It connects WHMCS products to Proxmox VE clustesr so orders create guests automatically, clients manage their VPS from the Client Area, and admins control servers, IP pools, firewall templates, cloud-init scripts, backups, and console access from one place",
@@ -1752,13 +1766,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 199,
+  "itemCount": 201,
   "lastCommit": {
-    "sha": "2252b4f80bfc1923fbf2d86f07ea2711a020760a",
-    "short_sha": "2252b4f",
-    "message": "Add V2K Migrate",
+    "sha": "1482a9aac7880c42a870be981af5af71356054b4",
+    "short_sha": "1482a9a",
+    "message": "Add ProxCloud",
     "author": "Alexander K.",
-    "date": "2026-12-01T20:56:21Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/2252b4f80bfc1923fbf2d86f07ea2711a020760a"
+    "date": "2026-12-06T11:06:40Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/1482a9aac7880c42a870be981af5af71356054b4"
   }
 }
