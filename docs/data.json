@@ -1704,6 +1704,13 @@
       "name": "VPS control panels",
       "items": [
         {
+          "name": "BillingServ",
+          "url": "https://www.billingserv.com/integrations/proxmox/",
+          "description": "Cloud billing and automated VPS provisioning for Proxmox VE.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/www.billingserv.com.ico"
+        },
+        {
           "name": "Cloudmox",
           "url": "https://www.cloudmox.eu/",
           "description": "A Proxmox add on that is a Web based multi-tenant control panel. Proxmox manages the clusters (settings like HA, DRS, Storage, networking), Cloudmox manages all the access, limits, white labelling, billing, tenants, users and security. It allows tenants, users and user groups to create and control VMs and prevent misconfigurations.",
@@ -1766,13 +1773,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 201,
+  "itemCount": 202,
   "lastCommit": {
-    "sha": "1482a9aac7880c42a870be981af5af71356054b4",
-    "short_sha": "1482a9a",
-    "message": "Add ProxCloud",
+    "sha": "a5eb65994d4bd3476213afe7d5652b79d8b3b3ef",
+    "short_sha": "a5eb659",
+    "message": "Merge pull request #24 from BillingServ/patch-1",
     "author": "Alexander K.",
-    "date": "2026-12-06T11:06:40Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/1482a9aac7880c42a870be981af5af71356054b4"
+    "date": "2026-12-07T19:11:00Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/a5eb65994d4bd3476213afe7d5652b79d8b3b3ef"
   }
 }
