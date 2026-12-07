@@ -332,6 +332,7 @@
 
 ## VPS control panels
 
+* [BillingServ](https://www.billingserv.com/integrations/proxmox/) - Cloud billing and automated VPS provisioning for Proxmox VE.
 * [Cloudmox](https://www.cloudmox.eu/) - A Proxmox add on that is a Web based multi-tenant control panel. Proxmox manages the clusters (settings like HA, DRS, Storage, networking), Cloudmox manages all the access, limits, white labelling, billing, tenants, users and security. It allows tenants, users and user groups to create and control VMs and prevent misconfigurations.
 * [NodeRings](https://noderings.com) - SaaS control plane and VPS marketplace for hosting providers who connect Proxmox VE (also VirtFusion and SolusVM 2).
 * [Proxmox VE VPS & Cloud For WHMCS](https://www.modulesgarden.com/products/whmcs/proxmox-ve-vps) - High-powered module that automates every step of the virtual server provisioning process, from initial setup to ongoing management.
