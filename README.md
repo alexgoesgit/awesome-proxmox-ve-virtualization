@@ -215,6 +215,7 @@
 * [proxmove](https://github.com/ossobv/proxmove) - Migrate virtual machines between different Proxmox VE clusters with minimal downtime.
 * [ProxMigrate](https://github.com/AthenaNetworks/ProxMigrate) - Powerful, user-friendly command-line tool for migrating virtual machines between Proxmox VE servers.
 * [V2K Migrate](https://v2kmigrate.com/) - Enterprise tool designed to migrate virtual machines from VMware to Apache CloudStack and Proxmox VE.
+* [ZeroLog Migrate](https://github.com/ZerologCH/zerolog-migrate) - Open-source (MIT) VMware ESXi-to-Proxmox VE migration toolkit with a zero-upload WebAssembly planner (RVTools/VMX, N+1 cluster placement) and a local Rust runner for cold and CBT warm migrations without VDDK.
 
 ## Mobile Apps
 
