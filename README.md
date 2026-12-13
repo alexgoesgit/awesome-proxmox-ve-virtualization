@@ -96,6 +96,7 @@
 * [pve-flr-portal](https://github.com/treycentric/pve-flr-portal) - File Level Restore Portal for Proxmox Backup Server.
 * [pve-zsync](https://pve.proxmox.com/wiki/PVE-zsync) - Official ZFS replication helper for copying VM and container datasets between hosts.
 * [Rubrik Data Protection for Proxmox VE](https://www.rubrik.com/solutions/proxmox-ve) - Rubrik enables you to protect Proxmox workloads with the same immutable, air-gapped architecture used for your VMware, cloud, and SaaS environments—all managed through a single pane of glass.
+* [S3 Compatible](https://github.com/sufficit/sufficit-proxmox-s3) - Shared S3 storage for Proxmox VE backups with resumable uploads and SHA-256 verification on restore.
 * [Salvanza](https://github.com/Salvanza/salvanza_client) - Open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows and Linux (amd64 and arm64), with a desktop app, background service and command line. Restore, Undelete, Roll back, encryption, deduplication and P2V.
 * [SEP sesam for Proxmox Virtual Environment](https://www.sep.de/solutions/proxmox-hypervisor/) - Efficient data protection for virtual machines running on Proxmox VE.
 * [Storware Backup&Recovery](https://storware.eu/solutions/virtual-machine-backup-and-recovery/proxmox-ve-backup-and-recovery/) - Comprehensive data protection for virtual machines, containers, and files on Proxmox VE.
