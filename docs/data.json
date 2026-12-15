@@ -68,6 +68,13 @@
               "description": "Proxmox API in golang. For /api2/json.",
               "links": [],
               "favicon": "https://cdn.simpleicons.org/github/181717"
+            },
+            {
+              "name": "proxmox-apiclient-go",
+              "url": "https://github.com/fivetwenty-io/proxmox-apiclient-go",
+              "description": "Typed Go client for the Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager REST APIs.",
+              "links": [],
+              "favicon": "https://cdn.simpleicons.org/github/181717"
             }
           ]
         },
@@ -359,6 +366,13 @@
           "favicon": "https://icons.duckduckgo.com/ip3/www.rubrik.com.ico"
         },
         {
+          "name": "S3 Compatible",
+          "url": "https://github.com/sufficit/sufficit-proxmox-s3",
+          "description": "Shared S3 storage for Proxmox VE backups with resumable uploads and SHA-256 verification on restore.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "Salvanza",
           "url": "https://github.com/Salvanza/salvanza_client",
           "description": "Open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows and Linux (amd64 and arm64), with a desktop app, background service and command line. Restore, Undelete, Roll back, encryption, deduplication and P2V.",
@@ -427,6 +441,13 @@
           "name": "LWS - Linux Web Services CLI",
           "url": "https://github.com/fabriziosalmi/lws",
           "description": "Unified command line interface for Proxmox, LXC and Docker.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
+          "name": "pmx",
+          "url": "https://github.com/fivetwenty-io/proxmox-cli",
+          "description": "Command-line client for Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager with named contexts and table, JSON, or YAML output.",
           "links": [],
           "favicon": "https://cdn.simpleicons.org/github/181717"
         },
@@ -1053,6 +1074,13 @@
           "description": "Enterprise tool designed to migrate virtual machines from VMware to Apache CloudStack and Proxmox VE.",
           "links": [],
           "favicon": "https://icons.duckduckgo.com/ip3/v2kmigrate.com.ico"
+        },
+        {
+          "name": "ZeroLog Migrate",
+          "url": "https://github.com/ZerologCH/zerolog-migrate",
+          "description": "Open-source (MIT) VMware ESXi-to-Proxmox VE migration toolkit with a zero-upload WebAssembly planner (RVTools/VMX, N+1 cluster placement) and a local Rust runner for cold and CBT warm migrations without VDDK.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
         }
       ],
       "subgroups": []
@@ -1773,13 +1801,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 202,
+  "itemCount": 206,
   "lastCommit": {
-    "sha": "a5eb65994d4bd3476213afe7d5652b79d8b3b3ef",
-    "short_sha": "a5eb659",
-    "message": "Merge pull request #24 from BillingServ/patch-1",
+    "sha": "f87aec1632c0ffa57d8eecbc31adf76a2b5a930c",
+    "short_sha": "f87aec1",
+    "message": "Merge pull request #25 from ZeroLogAdminCH/add-zerolog-migrate",
     "author": "Alexander K.",
-    "date": "2026-12-07T19:11:00Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/a5eb65994d4bd3476213afe7d5652b79d8b3b3ef"
+    "date": "2026-12-15T20:28:46Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f87aec1632c0ffa57d8eecbc31adf76a2b5a930c"
   }
 }
