@@ -107,6 +107,7 @@
 * [cv4pve-cli](https://github.com/Corsinvest/cv4pve-cli) - kubectl-style remote CLI for Proxmox VE with multi-cluster contexts and shell completion.
 * [dockur/proxmox](https://github.com/dockur/proxmox) - Full Proxmox VE node running inside a Docker container, for labs and CI.
 * [LWS - Linux Web Services CLI](https://github.com/fabriziosalmi/lws) - Unified command line interface for Proxmox, LXC and Docker.
+* [pmx](https://github.com/fivetwenty-io/proxmox-cli) - Command-line client for Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager with named contexts and table, JSON, or YAML output.
 * [Proxhawk-tui](https://github.com/Mrdindon/proxhawk-tui) - A text console for Proxmox VE.
 * [ProxMorph](https://github.com/IT-BAER/proxmorph) - CSS themes for Proxmox VE, PBS, and PDM - integrates with the native Color Theme selector.
 * [Proxmox Manager](https://github.com/TimInTech/proxmox-manager) - Single-file Bash tool for managing Proxmox VMs and containers.
