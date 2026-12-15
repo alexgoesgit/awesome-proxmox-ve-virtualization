@@ -54,6 +54,7 @@
 * Go
   * [go-proxmox](https://github.com/luthermonson/go-proxmox) - Typed Go client for the Proxmox VE REST API.
   * [Proxmox API Go](https://github.com/Telmate/proxmox-api-go) - Proxmox API in golang. For /api2/json.  
+  * [proxmox-apiclient-go](https://github.com/fivetwenty-io/proxmox-apiclient-go) - Typed Go client for the Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager REST APIs.
 * Java
   * [Proxmox VE Client API Java](https://github.com/Corsinvest/cv4pve-api-java) - Java API client Libraries.
 * Perl
