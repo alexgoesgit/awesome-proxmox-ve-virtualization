@@ -134,6 +134,7 @@
 ### macOS
 
 * [ProxmoxBar](https://github.com/ryzenixx/proxmoxbar-macos) - Native macOS menu bar app for monitoring and controlling Proxmox VE resources.
+* [Gold VM Manager](https://goldvmmanager.com) - Native macOS GUI for Tart VMs on Apple Silicon: isolated Linux desktops for AI coding agents, one-click templates, drag-and-drop file transfer.
 
 ### Windows & Linux
 
