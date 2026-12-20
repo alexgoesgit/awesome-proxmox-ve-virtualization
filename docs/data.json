@@ -958,6 +958,13 @@
           "favicon": "https://cdn.simpleicons.org/github/181717"
         },
         {
+          "name": "Light Suite 4 Proxmox VE",
+          "url": "https://github.com/AMN001/light-suite-4-proxmox-ve",
+          "description": "Simple web dashboard for a single Proxmox VE home server featuring ZFS & SMART monitoring, patch management, VM/LXC snapshots with rollback, and hardware control.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "MultiPortal",
           "url": "https://multiportal.io/",
           "description": "One platform to deploy, manage, and scale environments effortlessly, cut the complexity boost efficiency, and take control of your infrastructure",
@@ -1815,13 +1822,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 208,
+  "itemCount": 209,
   "lastCommit": {
-    "sha": "6c6d9eec138cf2973070e1f6501cf6b91c638f14",
-    "short_sha": "6c6d9ee",
-    "message": "Merge pull request #29 from SikamikanikoBG/add-homelab-monitor",
+    "sha": "c501efd95092ad8e222e4a2295221d9947a0ccea",
+    "short_sha": "c501efd",
+    "message": "Merge pull request #33 from AMN001/patch-1",
     "author": "Alexander K.",
-    "date": "2026-12-20T11:21:03Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/6c6d9eec138cf2973070e1f6501cf6b91c638f14"
+    "date": "2026-12-20T11:53:48Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/c501efd95092ad8e222e4a2295221d9947a0ccea"
   }
 }
