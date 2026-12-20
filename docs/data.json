@@ -452,6 +452,13 @@
           "favicon": "https://cdn.simpleicons.org/github/181717"
         },
         {
+          "name": "pmxcli",
+          "url": "https://github.com/anibalojeda/pmxcli",
+          "description": "AWS CLI-style command-line client for Proxmox VE with searchable API commands, shell completion, VM IP discovery, and offline request previews.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "Proxhawk-tui",
           "url": "https://github.com/Mrdindon/proxhawk-tui",
           "description": "A text console for Proxmox VE.",
@@ -1212,6 +1219,13 @@
           "favicon": "https://cdn.simpleicons.org/grafana/F46800"
         },
         {
+          "name": "HomeLab Monitor",
+          "url": "https://github.com/SikamikanikoBG/homelab-monitor",
+          "description": "Self-hosted one-page dashboard that reads a Proxmox VE node over SSH with no agent, alongside the rest of the fleet, with per-card GPU truth and power cost by the hour.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "LibreNMS",
           "url": "https://docs.librenms.org/Extensions/Proxmox/",
           "description": "Community-based GPL-licensed network monitoring system. Discovers the virtual machines and LXC containers of Proxmox VE hosts and polls their CPU, memory, disk, disk IO and network usage with the Proxmox VE API.",
@@ -1801,13 +1815,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 206,
+  "itemCount": 208,
   "lastCommit": {
-    "sha": "f87aec1632c0ffa57d8eecbc31adf76a2b5a930c",
-    "short_sha": "f87aec1",
-    "message": "Merge pull request #25 from ZeroLogAdminCH/add-zerolog-migrate",
+    "sha": "6c6d9eec138cf2973070e1f6501cf6b91c638f14",
+    "short_sha": "6c6d9ee",
+    "message": "Merge pull request #29 from SikamikanikoBG/add-homelab-monitor",
     "author": "Alexander K.",
-    "date": "2026-12-15T20:28:46Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/f87aec1632c0ffa57d8eecbc31adf76a2b5a930c"
+    "date": "2026-12-20T11:21:03Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/6c6d9eec138cf2973070e1f6501cf6b91c638f14"
   }
 }
