@@ -246,6 +246,7 @@
 * [Datadog](https://docs.datadoghq.com/integrations/proxmox/) - Observability and security platform used to monitor applications, infrastructure, logs, networks, user experience, and cloud environments at any scale.
 * [Fivenines](https://fivenines.io/features/proxmox-monitoring) - Hosted monitoring for Proxmox VE clusters, nodes, VMs and LXC containers.
 * [Grafana: Proxmox via Prometheus](https://grafana.com/grafana/dashboards/10347-proxmox-via-prometheus/) - Standard Grafana dashboard for the Prometheus Proxmox VE exporter.
+* [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Self-hosted one-page dashboard that reads a Proxmox VE node over SSH with no agent, alongside the rest of the fleet, with per-card GPU truth and power cost by the hour.
 * [LibreNMS](https://docs.librenms.org/Extensions/Proxmox/) - Community-based GPL-licensed network monitoring system. Discovers the virtual machines and LXC containers of Proxmox VE hosts and polls their CPU, memory, disk, disk IO and network usage with the Proxmox VE API.
 * [LPAR2RRD](https://lpar2rrd.com/Proxmox-monitoring.php) - Server Performance Monitoring Tool - agentless monitoring, all data is gathered from Proxmox API.
 * [ManageEngine OpManager](https://www.manageengine.com/network-monitoring/proxmox-monitoring.html) -  Network and IT‑infrastructure monitoring platform.
