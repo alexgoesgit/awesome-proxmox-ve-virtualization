@@ -331,6 +331,7 @@
 * [Techno Tim](https://technotim.live/tags/proxmox/) - Homelab blog and videos covering clusters, backups, and helper scripts ([YouTube](https://www.youtube.com/c/TechnoTimLive)).
 * [Tutorial for setting up vGPU Unlock on PVE 8.x](https://gitlab.com/polloloco/vgpu-proxmox) - Guide to install NVIDIA vGPU host drivers on Proxmox VE.
 * [VirtualizationHowTo](https://www.virtualizationhowto.com/tag/proxmox-ve/) - Proxmox VE tutorials and tool roundups.
+* [WireGuard on Proxmox VE](https://www.vpnsmith.com/en/blog/wireguard-proxmox-2026) - Host vs VM vs LXC for a WireGuard endpoint, with the /dev/net/tun passthrough an unprivileged LXC needs and guest routing through the tunnel.
 
 ## VDI
 
