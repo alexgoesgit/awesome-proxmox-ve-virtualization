@@ -1723,6 +1723,13 @@
           "description": "Proxmox VE tutorials and tool roundups.",
           "links": [],
           "favicon": "https://icons.duckduckgo.com/ip3/www.virtualizationhowto.com.ico"
+        },
+        {
+          "name": "WireGuard on Proxmox VE",
+          "url": "https://www.vpnsmith.com/en/blog/wireguard-proxmox-2026",
+          "description": "Host vs VM vs LXC for a WireGuard endpoint, with the /dev/net/tun passthrough an unprivileged LXC needs and guest routing through the tunnel.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/www.vpnsmith.com.ico"
         }
       ],
       "subgroups": []
@@ -1822,13 +1829,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 209,
+  "itemCount": 210,
   "lastCommit": {
-    "sha": "c501efd95092ad8e222e4a2295221d9947a0ccea",
-    "short_sha": "c501efd",
-    "message": "Merge pull request #33 from AMN001/patch-1",
+    "sha": "ede39a421137d28f99b874aa0758a05d0b3c48ea",
+    "short_sha": "ede39a4",
+    "message": "Merge pull request #36 from ricco020/add-wireguard-proxmox-guide",
     "author": "Alexander K.",
-    "date": "2026-12-20T11:53:48Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/c501efd95092ad8e222e4a2295221d9947a0ccea"
+    "date": "2026-12-24T15:08:40Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/ede39a421137d28f99b874aa0758a05d0b3c48ea"
   }
 }
