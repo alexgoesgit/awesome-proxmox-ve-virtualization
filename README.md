@@ -163,6 +163,7 @@
 
 ## Guest Automation
 
+* [Neckrez cloud-init generator](https://neckrez.tech/tools/cloud-init-generator) - Form that builds a cloud-config file for Debian and Ubuntu guests: SSH-key user, hardened SSH, ufw, fail2ban, swap and Docker.
 * [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Browser tool that writes #cloud-config user-data for Ubuntu and Debian guests: sudo user with SSH key, root and password login off, updates, ufw, fail2ban and swap.
 * [Open Image Cloud](https://openimages.cloud) - Signed, boot-tested qcow2 cloud images for Proxmox VE templates, kept up to date on the node by oic-sync.
 * [OpenCore-ISO - OpenCore for Proxmox VE / QEMU](https://github.com/LongQT-sea/OpenCore-ISO) - OpenCore ISO image for running macOS virtual machines on Proxmox VE and QEMU/KVM. No legacy configurations, no OVMF patches, no kernel patches, true vanilla macOS.
