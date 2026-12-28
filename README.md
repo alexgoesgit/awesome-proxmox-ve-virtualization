@@ -134,6 +134,7 @@
 
 ### macOS
 
+* [Homelab Bar](https://apps.apple.com/us/app/id6842864358) - Paid macOS menu bar app for monitoring Proxmox VE nodes and starting or stopping VMs and containers, with Synology and TrueNAS support.
 * [ProxmoxBar](https://github.com/ryzenixx/proxmoxbar-macos) - Native macOS menu bar app for monitoring and controlling Proxmox VE resources.
 
 ### Windows & Linux
