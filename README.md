@@ -100,6 +100,7 @@
 * [S3 Compatible](https://github.com/sufficit/sufficit-proxmox-s3) - Shared S3 storage for Proxmox VE backups with resumable uploads and SHA-256 verification on restore.
 * [Salvanza](https://github.com/Salvanza/salvanza_client) - Open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows and Linux (amd64 and arm64), with a desktop app, background service and command line. Restore, Undelete, Roll back, encryption, deduplication and P2V.
 * [SEP sesam for Proxmox Virtual Environment](https://www.sep.de/solutions/proxmox-hypervisor/) - Efficient data protection for virtual machines running on Proxmox VE.
+* [ServerCrate](https://servercrate.net/proxmox-backup-server-hosting/) - Hosted Proxmox Backup Server datastores in Los Angeles, from 100 GB, with a backup token that cannot delete or prune.
 * [Storware Backup&Recovery](https://storware.eu/solutions/virtual-machine-backup-and-recovery/proxmox-ve-backup-and-recovery/) - Comprehensive data protection for virtual machines, containers, and files on Proxmox VE.
 * [Veeam Backup for Proxmox](https://www.veeam.com/blog/veeam-backup-for-proxmox.html) - Well-known Enterprise backup solution.
 * [Vinchin Backup & Recovery](https://www.vinchin.com/proxmox-backup.html) - Secure data protection and disaster recovery for VMs, cloud instances, databases, Exchange, and unstructured data ([trial](https://www.vinchin.com/vinchin-software-documentation-downloads.html), [docs](https://helpcenter.vinchin.com/)).
