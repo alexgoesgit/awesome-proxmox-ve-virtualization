@@ -387,6 +387,13 @@
           "favicon": "https://icons.duckduckgo.com/ip3/www.sep.de.ico"
         },
         {
+          "name": "ServerCrate",
+          "url": "https://servercrate.net/proxmox-backup-server-hosting/",
+          "description": "Hosted Proxmox Backup Server datastores in Los Angeles, from 100 GB, with a backup token that cannot delete or prune.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/servercrate.net.ico"
+        },
+        {
           "name": "Storware Backup&Recovery",
           "url": "https://storware.eu/solutions/virtual-machine-backup-and-recovery/proxmox-ve-backup-and-recovery/",
           "description": "Comprehensive data protection for virtual machines, containers, and files on Proxmox VE.",
@@ -582,6 +589,13 @@
           "name": "macOS",
           "items": [
             {
+              "name": "Homelab Bar",
+              "url": "https://apps.apple.com/us/app/id6842864358",
+              "description": "Paid macOS menu bar app for monitoring Proxmox VE nodes and starting or stopping VMs and containers, with Synology and TrueNAS support.",
+              "links": [],
+              "favicon": "https://icons.duckduckgo.com/ip3/apps.apple.com.ico"
+            },
+            {
               "name": "ProxmoxBar",
               "url": "https://github.com/ryzenixx/proxmoxbar-macos",
               "description": "Native macOS menu bar app for monitoring and controlling Proxmox VE resources.",
@@ -713,6 +727,13 @@
       "id": "guest-automation",
       "name": "Guest Automation",
       "items": [
+        {
+          "name": "Neckrez cloud-init generator",
+          "url": "https://neckrez.tech/tools/cloud-init-generator",
+          "description": "Form that builds a cloud-config file for Debian and Ubuntu guests: SSH-key user, hardened SSH, ufw, fail2ban, swap and Docker.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/neckrez.tech.ico"
+        },
         {
           "name": "NoctHost cloud-init generator",
           "url": "https://nocthost.com/tools/cloud-init-generator",
@@ -892,6 +913,13 @@
           "name": "Netbox-SSOT",
           "url": "https://github.com/bl4ko/netbox-ssot",
           "description": "Microservice that syncs objects from multiple sources (including Proxmox) into NetBox as automatic SSOT",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
+          "name": "Scanopy",
+          "url": "https://github.com/scanopy/scanopy",
+          "description": "Network documentation tool that reads VMs, LXC containers and the node running each from Proxmox VE, and draws them in a workload diagram.",
           "links": [],
           "favicon": "https://cdn.simpleicons.org/github/181717"
         }
@@ -1829,13 +1857,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 210,
+  "itemCount": 214,
   "lastCommit": {
-    "sha": "ede39a421137d28f99b874aa0758a05d0b3c48ea",
-    "short_sha": "ede39a4",
-    "message": "Merge pull request #36 from ricco020/add-wireguard-proxmox-guide",
+    "sha": "b0e058386f90906fef5c8eaaf11dada75f7c434e",
+    "short_sha": "b0e0583",
+    "message": "Merge pull request #40 from mayanayza/add-scanopy",
     "author": "Alexander K.",
-    "date": "2026-12-24T15:08:40Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/ede39a421137d28f99b874aa0758a05d0b3c48ea"
+    "date": "2026-12-31T13:14:49Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/b0e058386f90906fef5c8eaaf11dada75f7c434e"
   }
 }
