@@ -197,6 +197,7 @@
 * [netbox-proxbox](https://www.emersonfelipesp.com/netbox-proxbox) - Netbox Plugin for integration between Proxmox and Netbox.
 * [Proxmox Virtual Environment CMDB importer](https://www.versio.io/en/import-proxmox-cmdb-configuration-item.html) - Import, historize and process virtualized infrastructure configuration items into Versio.io.
 * [Netbox-SSOT](https://github.com/bl4ko/netbox-ssot) - Microservice that syncs objects from multiple sources (including Proxmox) into NetBox as automatic SSOT
+* [Scanopy](https://github.com/scanopy/scanopy) - Network documentation tool that reads VMs, LXC containers and the node running each from Proxmox VE, and draws them in a workload diagram.
 
 ## Management
 
