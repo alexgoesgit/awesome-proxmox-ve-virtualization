@@ -142,6 +142,7 @@
 
 ### Windows & Linux
 
+* [KVM Studio](https://rm-networks.fr/kvm-studio/) - Virtualization workstation and hypervisor dashboard for Linux and Windows: QEMU/KVM virtual machines, network labs, Proxmox VE and ESXi in one window.
 * [VirtDeck](https://github.com/mcluremail/virtdeck) - Native desktop client for Proxmox VE: monitoring, VM/container management, backups and direct Proxmox Backup Server integration (PySide6, Windows and Linux).
   
 ## Documentation
