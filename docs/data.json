@@ -271,6 +271,13 @@
           "favicon": "https://cdn.simpleicons.org/github/181717"
         },
         {
+          "name": "MSP360 Backup for Proxmox",
+          "url": "https://www.msp360.com/backup/vm/proxmox-backup/",
+          "description": "Back up Proxmox VE virtual machines with secure, hypervisor-level backup \u2013 stored directly to the cloud storage.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/www.msp360.com.ico"
+        },
+        {
           "name": "NAKIVO Backup & Replication",
           "url": "https://www.nakivo.com/proxmox-backup/",
           "description": "Backup, replication, failover, cloud/tape backup, granular restore, and disaster recovery orchestration for virtual, physical, cloud, and SaaS environments",
@@ -399,6 +406,13 @@
           "description": "Comprehensive data protection for virtual machines, containers, and files on Proxmox VE.",
           "links": [],
           "favicon": "https://icons.duckduckgo.com/ip3/storware.eu.ico"
+        },
+        {
+          "name": "Tuxis Proxmox Backup Server",
+          "url": "https://www.tuxis.nl/en/proxmox-backup-server",
+          "description": "Tuxis offers Proxmox Backup Server (PBS) as a cloud service with data storage facilities in Ede, Amsterdam, and D\u00fcsseldorf.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/www.tuxis.nl.ico"
         },
         {
           "name": "Veeam Backup for Proxmox",
@@ -607,6 +621,13 @@
         {
           "name": "Windows & Linux",
           "items": [
+            {
+              "name": "KVM Studio",
+              "url": "https://rm-networks.fr/kvm-studio/",
+              "description": "Virtualization workstation and hypervisor dashboard for Linux and Windows: QEMU/KVM virtual machines, network labs, Proxmox VE and ESXi in one window.",
+              "links": [],
+              "favicon": "https://icons.duckduckgo.com/ip3/rm-networks.fr.ico"
+            },
             {
               "name": "VirtDeck",
               "url": "https://github.com/mcluremail/virtdeck",
@@ -1857,13 +1878,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 214,
+  "itemCount": 217,
   "lastCommit": {
-    "sha": "b0e058386f90906fef5c8eaaf11dada75f7c434e",
-    "short_sha": "b0e0583",
-    "message": "Merge pull request #40 from mayanayza/add-scanopy",
+    "sha": "c28efbe289eb7d1029601fb25a3956db3b68f2e2",
+    "short_sha": "c28efbe",
+    "message": "Add KVM Studio",
     "author": "Alexander K.",
-    "date": "2026-12-31T13:14:49Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/b0e058386f90906fef5c8eaaf11dada75f7c434e"
+    "date": "2027-01-02T12:49:48Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/c28efbe289eb7d1029601fb25a3956db3b68f2e2"
   }
 }
