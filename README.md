@@ -249,6 +249,7 @@
 
 ## Monitoring
 
+* [Beszel](https://www.beszel.dev/) - A lightweight server monitoring platform that includes Docker statistics, historical data, and alert functions. It can monitor the virtual machines and LXC containers on Proxmox VE nodes.
 * [CheckMK](https://checkmk.com/blog/proxmox-monitoring) - Proxmox Monitoring: How to Do it Efficiently with Checkmk.
 * [check_pve](https://github.com/nbuchwitz/check_pve) - Icinga check command for Proxmox VE via API.
 * [Datadog](https://docs.datadoghq.com/integrations/proxmox/) - Observability and security platform used to monitor applications, infrastructure, logs, networks, user experience, and cloud environments at any scale.
