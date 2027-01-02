@@ -1069,6 +1069,13 @@
           "favicon": "https://cdn.simpleicons.org/proxmox/E57000"
         },
         {
+          "name": "PVMSS",
+          "url": "https://github.com/julienhmmt/pvmss",
+          "description": "A lightweight, self-service web portal for Proxmox Virtual Environment. It allows users to create and manage virtual machines without needing direct access to the Proxmox web UI.",
+          "links": [],
+          "favicon": "https://cdn.simpleicons.org/github/181717"
+        },
+        {
           "name": "SkyLab",
           "url": "https://github.com/SkyLab-tw/SkyLab",
           "description": "A self-hosted cloud for schools: students request VMs, teachers spin up whole classrooms, admins keep Proxmox VE under control.",
@@ -1239,6 +1246,13 @@
       "id": "monitoring",
       "name": "Monitoring",
       "items": [
+        {
+          "name": "Beszel",
+          "url": "https://www.beszel.dev/",
+          "description": "A lightweight server monitoring platform that includes Docker statistics, historical data, and alert functions. It can monitor the virtual machines and LXC containers on Proxmox VE nodes.",
+          "links": [],
+          "favicon": "https://icons.duckduckgo.com/ip3/www.beszel.dev.ico"
+        },
         {
           "name": "CheckMK",
           "url": "https://checkmk.com/blog/proxmox-monitoring",
@@ -1878,13 +1892,13 @@
       "subgroups": []
     }
   ],
-  "itemCount": 217,
+  "itemCount": 219,
   "lastCommit": {
-    "sha": "c28efbe289eb7d1029601fb25a3956db3b68f2e2",
-    "short_sha": "c28efbe",
-    "message": "Add KVM Studio",
+    "sha": "5c7a8328149715aa1ef0fa5c5cadb64efcf20c08",
+    "short_sha": "5c7a832",
+    "message": "Add PVMSS",
     "author": "Alexander K.",
-    "date": "2027-01-02T12:49:48Z",
-    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/c28efbe289eb7d1029601fb25a3956db3b68f2e2"
+    "date": "2027-01-02T12:57:12Z",
+    "url": "https://github.com/alexgoesgit/awesome-proxmox-ve-virtualization/commit/5c7a8328149715aa1ef0fa5c5cadb64efcf20c08"
   }
 }
